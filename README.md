@@ -1,7 +1,7 @@
 <h1 align="center">Md Dilnawaz Zaman</h1>
 
 <p align="center">
-  Backend Engineering &nbsp;·&nbsp; Distributed Systems &nbsp;·&nbsp; AI Systems
+  AI Evaluation &amp; Benchmark Author &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; Full-Stack Systems
 </p>
 
 <p align="center">
@@ -13,50 +13,46 @@
 </p>
 
 <p align="center">
-  I design resilient backend services, event-driven telemetry pipelines, and AI-assisted<br/>
-  operational tooling backed by automated tests, reproducible containers, and strict safety gates.
+  Software engineer building backend systems, APIs, and AI-driven applications, while authoring<br/>
+  containerized benchmark tasks, reference solutions, and automated scorers for frontier coding agents.
 </p>
 
 <p align="center">
   <a href="https://dilnawaz-ai.github.io/opspilot-ai/"><img src="https://img.shields.io/badge/OpsPilot_AI-Live_Demo-0B6477?style=for-the-badge&logo=github&logoColor=white" height="26" alt="OpsPilot AI Live Demo" /></a>&nbsp;
+  <a href="https://linkedin.com/in/mddilnawazzaman"><img src="https://img.shields.io/badge/LinkedIn-mddilnawazzaman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
   <a href="https://github.com/Dilnawaz-ai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Public_Code-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="GitHub Repositories" /></a>&nbsp;
   <a href="mailto:mddilnawazzaman@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-18A05F?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email Md Dilnawaz Zaman" /></a>
 </p>
 
 ---
 
-## Systems & architecture work
+## AI evaluation &amp; benchmark work
 
-My focus is building production-minded backend systems that stay reliable under failure: idempotent ingestion, asynchronous event streams, strict tenant boundaries, and verifiable automation.
+I turn real-world software engineering problems into reproducible evaluation tasks: containerized environments, reference solutions, automated test suites, and strict outcome scorers — then audit agent trajectories and submissions to separate model reasoning failures from verifier or environment bugs.
 
-| Area | Focus | What it looks like in practice |
+| Where | Role &amp; Period | What |
 | --- | --- | --- |
-| **Incident Intelligence** | OpsPilot AI | End-to-end failure detection, trace correlation, and AI root cause hypotheses across microservices ([Live Demo](https://dilnawaz-ai.github.io/opspilot-ai/)). |
-| **Event Pipelines** | Kafka · Idempotency | Organization-scoped deduplication keys, Dead Letter Queue routing, and graceful synchronous fallback when brokers degrade. |
-| **Multi-Tenant APIs** | Spring Boot · Security | Stateless JWT authentication, RBAC (`ADMIN`, `ENGINEER`, `VIEWER`), Flyway SQL migrations, and optimistic locking. |
-| **AI Guardrails** | Python · FastAPI | Structured JSON schema enforcement, evidence deduplication, and deterministic rule-based fallback when LLM providers time out. |
-| **Verification & CI** | JUnit 5 · Pytest · Vitest | Automated multi-stack test suites and Docker Compose setups running on GitHub Actions on every push. |
+| **Outlier AI** | Benchmark Task Author, Reviewer &amp; Auditor *(Freelance · 2026 – Present)* | Authored, reviewed, and audited AI agent evaluation tasks across two projects. Designed long-horizon engineering tasks with runnable containerized environments, reference solutions, automated scorers, and validation evidence. Audited submissions to ensure scorers measured actual outcomes, prevented answer leakage, and created weighted evaluation rubrics. |
+| **Handshake** | AI Training Contractor *(Freelance · Aug 2026 – Present · Remote, India)* | Developed realistic software engineering tasks and complex coding challenges to evaluate AI coding agents. Authored detailed issue descriptions, reference implementations, automated test cases, and STEM/engineering reasoning evaluations for complex codebases and frontier LLMs, diagnosing agent reasoning errors vs. scorer and environment issues. |
 
-### Engineering checklist
+### What an evaluation package requires
 
-A backend service is only production-ready when all five pieces hold together:
-
-| Piece | Why it matters |
+| Piece | Why it decides task quality |
 | --- | --- |
-| **Idempotent writes** | Network retries and at-least-once broker deliveries must never create duplicate records or double incidents. |
-| **Tenant isolation** | Every query and resource lookup enforces organization scope so cross-tenant reads fail closed. |
-| **Graceful degradation** | If Kafka or an external LLM is unreachable, core ingestion and incident workflows keep operating. |
-| **Human-in-the-loop AI** | AI analysis surfaces evidence-backed hypotheses and checklists; engineers verify before applying production changes. |
-| **Automated verification** | Integration tests validate real persistence, RBAC rules, and failure fallbacks automatically in CI. |
+| **Runnable environment** | Containerized and deterministic so results never drift across agent runs. |
+| **Reference implementation** | Proves solvability end-to-end and establishes the passing baseline. |
+| **Automated scorer &amp; tests** | Grades actual functional outcomes and test suites rather than surface formatting. |
+| **Leakage &amp; rubric audit** | Prevents answer leakage in visible assets and calibrates weighted scoring rubrics. |
+| **Failure attribution** | Isolates agent reasoning errors, hallucinated claims, scorer defects, and environment issues. |
 
 ---
 
-## Shipped & live
+## Shipped &amp; live
 
 | System | What it does |
 | --- | --- |
-| **[OpsPilot AI (Live Demo)](https://dilnawaz-ai.github.io/opspilot-ai/)** | Interactive enterprise SRE dashboard for microservice health, incident timelines, log/trace search, AI RCA, and MTTR/MTTA analytics. |
-| **[OpsPilot AI (Source)](https://github.com/Dilnawaz-ai/opspilot-ai)** | Full-stack repository: Java 21 + Spring Boot 3.4 backend, Python FastAPI AI analyzer, React + TypeScript UI, Docker Compose, and CI/CD. |
+| **[OpsPilot AI (Live Demo)](https://dilnawaz-ai.github.io/opspilot-ai/)** | Interactive AI-Powered Incident Detection, Investigation &amp; Resolution dashboard for microservice health, trace correlation, AI RCA, and MTTR/MTTA analytics. |
+| **[OpsPilot AI (Source)](https://github.com/Dilnawaz-ai/opspilot-ai)** | Java 21 + Spring Boot 3.4 backend, Apache Kafka with DLQ, Flyway PostgreSQL migrations, Python FastAPI AI analyzer, React + TypeScript UI, Docker Compose, and CI/CD. |
 
 ---
 
@@ -72,7 +68,7 @@ A backend service is only production-ready when all five pieces hold together:
 
 <!-- activity:start -->
 
-**5 public repositories** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+**6 public repositories** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
 
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
 - [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
@@ -88,34 +84,38 @@ A backend service is only production-ready when all five pieces hold together:
 
 ## Projects
 
-**[opspilot-ai](https://github.com/Dilnawaz-ai/opspilot-ai)** — AI-Powered Incident Detection, Investigation & Resolution Platform. Java 21 + Spring Boot 3.4, Apache Kafka with DLQ, Flyway PostgreSQL migrations, Python FastAPI AI analyzer, and React + TypeScript dashboard. [Try the live demo](https://dilnawaz-ai.github.io/opspilot-ai/).
+**[opspilot-ai](https://github.com/Dilnawaz-ai/opspilot-ai)** — AI-Powered Incident Detection, Investigation &amp; Resolution Platform (`Java 21`, `Spring Boot 3.4`, `Python FastAPI`, `React + TypeScript`, `Apache Kafka`, `PostgreSQL`, `Docker`). [Try the live demo](https://dilnawaz-ai.github.io/opspilot-ai/).
 
 **[StudentManagementSystem-Spring](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring)** — Spring framework backend application for managing student records and academic workflows.
 
-**[student-management-system](https://github.com/Dilnawaz-ai/student-management-system)** — Student Management System built with Java, JDBC, and MySQL.
+**[student-management-system](https://github.com/Dilnawaz-ai/student-management-system)** — Student Management System built with `Java`, `JDBC`, and `MySQL`.
 
-**[DevBook](https://github.com/Dilnawaz-ai/DevBook)** — Developer-focused web project repository.
+**[DevBook](https://github.com/Dilnawaz-ai/DevBook)** — Full-stack web application project repository.
 
-**[Amazon-Clone](https://github.com/Dilnawaz-ai/Amazon-Clone)** — E-commerce storefront interface crafted with HTML and CSS.
+**[Amazon-Clone](https://github.com/Dilnawaz-ai/Amazon-Clone)** — E-commerce storefront interface built with `HTML` and `CSS`.
 
 ---
 
-## Stack
+## Core skills &amp; stack
 
 | | |
 | --- | --- |
-| **Languages** | Java · Python · TypeScript · JavaScript · SQL |
-| **Backend** | Spring Boot · Spring Security · FastAPI · REST API design |
-| **Frontend** | React · Tailwind CSS · Vite |
-| **Data & Messaging** | PostgreSQL · MySQL · Redis · Apache Kafka · Flyway |
-| **Infra & Testing** | Docker · GitHub Actions · Prometheus · Grafana · JUnit 5 · Pytest · Vitest |
+| **Languages** | Python · Java · JavaScript · TypeScript · SQL |
+| **Software Engineering** | Backend Development · Full-Stack Development · API Development · Spring Boot · FastAPI · React · Debugging · Code Review · Code Optimization |
+| **AI &amp; LLM Evaluation** | LLM Evaluation · AI Model Evaluation · RLHF · Prompt Engineering · AI Response Ranking · Hallucination Detection · Model Output Assessment · Evaluation Rubrics |
+| **Testing &amp; QA** | Unit Testing · Automated Testing · API Testing · Regression Testing · Quality Assurance · Test Case Development · Error Analysis |
+| **Tools &amp; Infra** | Git · REST APIs · CI/CD · Docker · PostgreSQL · MySQL · Apache Kafka · Database Management · Code Validation · Technical Documentation |
 
-### Currently exploring
+### Certifications
 
-Kubernetes · OpenTelemetry distributed tracing · high-throughput event streaming · LLM reliability and evals
+- **Google Data Analytics** Professional Certificate
+- **IBM Data Science** Professional Certificate
+- **Microsoft Azure AI Fundamentals** (AI-900)
 
 ---
 
 ## Find me
 
-[GitHub](https://github.com/Dilnawaz-ai) · [OpsPilot AI Live Demo](https://dilnawaz-ai.github.io/opspilot-ai/) · mddilnawazzaman@gmail.com
+[LinkedIn](https://linkedin.com/in/mddilnawazzaman) · [GitHub](https://github.com/Dilnawaz-ai) · [OpsPilot AI Live Demo](https://dilnawaz-ai.github.io/opspilot-ai/) · mddilnawazzaman@gmail.com
+
+B.Tech Computer Science and Engineering, Galgotias University, 2019–2023 (CGPA: 8.5)
