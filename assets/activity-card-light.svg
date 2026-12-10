@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 165" width="640" height="165" role="img" aria-label="GitHub engineering summary for Dilnawaz-ai">
+  <rect x="1" y="1" width="638" height="163" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" />
+  <text x="24" y="34" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1f2328">GitHub Snapshot · @Dilnawaz-ai</text>
+  <text x="616" y="34" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#0b6477">LIVE API SYNC</text>
+
+  <rect x="24" y="52" width="184" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" />
+  <text x="38" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#656d76">Public Repositories</text>
+  <text x="38" y="102" font-family="ui-monospace, monospace" font-size="22" font-weight="700" fill="#1f2328">5</text>
+
+  <rect x="228" y="52" width="184" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" />
+  <text x="242" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#656d76">Flagship System</text>
+  <text x="242" y="101" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#0b6477">opspilot-ai</text>
+
+  <rect x="432" y="52" width="184" height="62" rx="8" fill="#f6f8fa" stroke="#d0d7de" />
+  <text x="446" y="76" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#656d76">Total Stars</text>
+  <text x="446" y="102" font-family="ui-monospace, monospace" font-size="22" font-weight="700" fill="#1f2328">0</text>
+
+  <text x="24" y="142" font-family="ui-monospace, monospace" font-size="12" fill="#656d76">Core Languages: <tspan fill="#1f2328">Java · JavaScript</tspan></text>
+</svg>

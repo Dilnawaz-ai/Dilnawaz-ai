@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 96"
+     width="612" height="96" role="img"
+     aria-label="Ship systems that prove it.">
+  <title>Ship systems that prove it.</title>
+  <defs>
+    <clipPath id="reveal-light">
+      <rect x="58.0" y="20" height="56" width="0">
+        <animate attributeName="width" values="0.0;19.2;38.4;57.6;76.8;96.0;115.2;134.4;153.6;172.8;192.0;211.2;230.4;249.6;268.8;288.0;307.2;326.4;345.6;364.8;384.0;403.2;422.4;441.6;460.8;480.0;499.2;518.4" keyTimes="0.0;0.017;0.0341;0.0511;0.0681;0.0852;0.1022;0.1193;0.1363;0.1533;0.1704;0.1874;0.2044;0.2215;0.2385;0.2556;0.2726;0.2896;0.3067;0.3237;0.3407;0.3578;0.3748;0.3919;0.4089;0.4259;0.443;0.46"
+                 dur="5.6s" repeatCount="indefinite" calcMode="discrete" />
+      </rect>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+        font-size: 33px;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+
+  <text x="18" y="60" class="mono" fill="#0b6477">&gt;</text>
+  <g clip-path="url(#reveal-light)">
+    <text x="58.0" y="60" class="mono" fill="#0f1012"
+          textLength="518.4" lengthAdjust="spacing">Ship systems that prove it.</text>
+  </g>
+  <rect x="582.4" y="30" width="13" height="38" fill="#18a05f">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1"
+             dur="1.05s" repeatCount="indefinite" />
+  </rect>
+</svg>
