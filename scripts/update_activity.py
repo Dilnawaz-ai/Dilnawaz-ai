@@ -78,10 +78,29 @@ def main() -> None:
             encoding="utf-8",
         )
 
+    prs_data = gh_get(f"/search/issues?q=is:pr+author:{USERNAME}+is:public&sort=updated&per_page=10")
+    prs = prs_data.get("items", [])
+
     lines = [
-        f"**{public_repos} public repositories** · Flagship: [**{flagship}**](https://github.com/{USERNAME}/{flagship})",
+        f"**{public_repos} public repositories** · **{len(prs)} pull requests** · Flagship: [**{flagship}**](https://github.com/{USERNAME}/{flagship})",
         "",
     ]
+    if prs:
+        lines.append("**Recent Pull Requests**")
+        lines.append("")
+        for pr in prs[:6]:
+            repo_full = pr.get("repository_url", "").split("/repos/")[-1]
+            if pr.get("pull_request", {}).get("merged_at"):
+                state = "MERGED"
+            elif pr.get("state") == "open":
+                state = "OPEN"
+            else:
+                state = "CLOSED"
+            lines.append(f"- [{repo_full} #{pr['number']} — {pr['title']}]({pr['html_url']}) `{state}`")
+        lines.append("")
+
+    lines.append("**Public Repositories**")
+    lines.append("")
     for r in own_repos[:5]:
         desc = r.get("description") or "Engineering repository"
         lang = r.get("language") or "Multi-stack"

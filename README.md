@@ -68,7 +68,13 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 <!-- activity:start -->
 
-**6 public repositories** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+**6 public repositories** · **1 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+
+**Recent Pull Requests**
+
+- [Dilnawaz-ai/opspilot-ai #1 — feat(incident): add incident postmortem report export API and UI](https://github.com/Dilnawaz-ai/opspilot-ai/pull/1) `MERGED`
+
+**Public Repositories**
 
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
 - [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
