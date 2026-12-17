@@ -52,6 +52,7 @@ I turn real-world software engineering problems into reproducible evaluation tas
 | System | What it does |
 | --- | --- |
 | **[OpsPilot AI (Live Demo)](https://dilnawaz-ai.github.io/opspilot-ai/)** | Interactive AI-Powered Incident Detection, Investigation &amp; Resolution dashboard for microservice health, trace correlation, AI RCA, and MTTR/MTTA analytics. |
+| **[AI Resume Generator (Live Demo)](https://dilnawaz-ai.github.io/ai-resume-generator/)** | Guided step-by-step ATS resume builder with mandatory validation, skippable optional sections, pluggable LLM backend, and PDF/Markdown export. |
 | **[OpsPilot AI (Source)](https://github.com/Dilnawaz-ai/opspilot-ai)** | Java 21 + Spring Boot 3.4 backend, Apache Kafka with DLQ, Flyway PostgreSQL migrations, Python FastAPI AI analyzer, React + TypeScript UI, Docker Compose, and CI/CD. |
 
 ---
@@ -68,19 +69,20 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 <!-- activity:start -->
 
-**6 public repositories** · **1 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+**7 public repositories** · **2 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
 
 **Recent Pull Requests**
 
+- [Dilnawaz-ai/opspilot-ai #6 — fix: multi-tenant isolation, telemetry race conditions, lifecycle detection & frontend resilience](https://github.com/Dilnawaz-ai/opspilot-ai/pull/6) `OPEN`
 - [Dilnawaz-ai/opspilot-ai #1 — feat(incident): add incident postmortem report export API and UI](https://github.com/Dilnawaz-ai/opspilot-ai/pull/1) `MERGED`
 
 **Public Repositories**
 
+- [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — AI Resume Generator - Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
 - [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
 - [**student-management-system**](https://github.com/Dilnawaz-ai/student-management-system) `Java` — Student Management System built with Java, JDBC and MySQL
 - [**DevBook**](https://github.com/Dilnawaz-ai/DevBook) `JavaScript` — Engineering repository
-- [**Amazon-Clone**](https://github.com/Dilnawaz-ai/Amazon-Clone) `Multi-stack` — Amazon Clone built using HTML And  CSS.
 
 <sub>Updated automatically from the GitHub API.</sub>
 
@@ -91,6 +93,8 @@ I turn real-world software engineering problems into reproducible evaluation tas
 ## Projects
 
 **[opspilot-ai](https://github.com/Dilnawaz-ai/opspilot-ai)** — AI-Powered Incident Detection, Investigation &amp; Resolution Platform (`Java 21`, `Spring Boot 3.4`, `Python FastAPI`, `React + TypeScript`, `Apache Kafka`, `PostgreSQL`, `Docker`). [Try the live demo](https://dilnawaz-ai.github.io/opspilot-ai/).
+
+**[ai-resume-generator](https://github.com/Dilnawaz-ai/ai-resume-generator)** — Guided Step-by-Step ATS Resume Builder (`Java 21`, `Spring Boot 3.4`, `React + TypeScript`, `Tailwind CSS`, pluggable LLM backend) with mandatory/skippable steps and PDF/Markdown export. [Try the live demo](https://dilnawaz-ai.github.io/ai-resume-generator/).
 
 **[StudentManagementSystem-Spring](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring)** — Spring framework backend application for managing student records and academic workflows.
 
