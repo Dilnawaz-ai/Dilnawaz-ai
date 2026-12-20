@@ -69,7 +69,7 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 <!-- activity:start -->
 
-**7 public repositories** · **2 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+**8 public repositories** · **2 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
 
 **Recent Pull Requests**
 
@@ -78,11 +78,11 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 **Public Repositories**
 
+- [**Dilnawaz-ai.github.io**](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io) `JavaScript` — Personal portfolio website of Md Dilnawaz Zaman — AI Evaluation Specialist & Software Engineer
 - [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — AI Resume Generator - Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
 - [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
 - [**student-management-system**](https://github.com/Dilnawaz-ai/student-management-system) `Java` — Student Management System built with Java, JDBC and MySQL
-- [**DevBook**](https://github.com/Dilnawaz-ai/DevBook) `JavaScript` — Engineering repository
 
 <sub>Updated automatically from the GitHub API.</sub>
 
