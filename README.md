@@ -1,7 +1,7 @@
 <h1 align="center">Md Dilnawaz Zaman</h1>
 
 <p align="center">
-  AI Evaluation &amp; Benchmark Author &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; Full-Stack Systems
+  AI Evaluation Specialist (Outlier AI · Handshake) &nbsp;·&nbsp; Backend Engineering &nbsp;·&nbsp; Full-Stack Systems
 </p>
 
 <p align="center">
@@ -14,36 +14,38 @@
 
 <p align="center">
   Software engineer building backend systems, APIs, and AI-driven applications, while authoring<br/>
-  containerized benchmark tasks, reference solutions, and automated scorers for frontier coding agents.
+  containerized benchmark tasks, solution patches, rubrics, and agent trajectory audits for frontier LLMs.
 </p>
 
 <p align="center">
+  <a href="https://dilnawaz-ai.github.io/"><img src="https://img.shields.io/badge/Portfolio-dilnawaz--ai.github.io-18A05F?style=for-the-badge&logo=firefox&logoColor=white" height="26" alt="Portfolio Website" /></a>&nbsp;
   <a href="https://dilnawaz-ai.github.io/opspilot-ai/"><img src="https://img.shields.io/badge/OpsPilot_AI-Live_Demo-0B6477?style=for-the-badge&logo=github&logoColor=white" height="26" alt="OpsPilot AI Live Demo" /></a>&nbsp;
+  <a href="https://dilnawaz-ai.github.io/ai-resume-generator/"><img src="https://img.shields.io/badge/AI_Resume-Live_Demo-4F46E5?style=for-the-badge&logo=github&logoColor=white" height="26" alt="AI Resume Generator Live Demo" /></a>&nbsp;
   <a href="https://linkedin.com/in/mddilnawazzaman"><img src="https://img.shields.io/badge/LinkedIn-mddilnawazzaman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://github.com/Dilnawaz-ai?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Public_Code-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="GitHub Repositories" /></a>&nbsp;
-  <a href="mailto:mddilnawazzaman@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-18A05F?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email Md Dilnawaz Zaman" /></a>
+  <a href="mailto:mddilnawazzaman@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Me-24292F?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email Md Dilnawaz Zaman" /></a>
 </p>
 
 ---
 
 ## AI evaluation &amp; benchmark work
 
-I turn real-world software engineering problems into reproducible evaluation tasks: containerized environments, reference solutions, automated test suites, and strict outcome scorers — then audit agent trajectories and submissions to separate model reasoning failures from verifier or environment bugs.
+I turn real-world software engineering problems into reproducible evaluation tasks: containerized environments, reference patches, automated test suites, and strict outcome rubrics — then audit multi-turn agent trajectories to separate reasoning failures from verifier or environment defects.
 
-| Where | Role &amp; Period | What |
+| Where &amp; Project | Role &amp; Period | What |
 | --- | --- | --- |
-| **Outlier AI** | Benchmark Task Author, Reviewer &amp; Auditor *(Freelance · 2026 – Present)* | Authored, reviewed, and audited AI agent evaluation tasks across two projects. Designed long-horizon engineering tasks with runnable containerized environments, reference solutions, automated scorers, and validation evidence. Audited submissions to ensure scorers measured actual outcomes, prevented answer leakage, and created weighted evaluation rubrics. |
-| **Handshake** | AI Training Contractor *(Freelance · Aug 2026 – Present · Remote, India)* | Developed realistic software engineering tasks and complex coding challenges to evaluate AI coding agents. Authored detailed issue descriptions, reference implementations, automated test cases, and STEM/engineering reasoning evaluations for complex codebases and frontier LLMs, diagnosing agent reasoning errors vs. scorer and environment issues. |
+| **Outlier AI · Project Dynamo** | Benchmark Task Author, Reviewer &amp; Auditor *(Freelance · 2026 – Present)* | Authored, reviewed, and audited long-horizon AI agent evaluation tasks with runnable containerized environments, reference solutions, automated scorers, and validation evidence. Audited submissions to ensure scorers measured actual outcomes, prevented answer leakage, and created weighted evaluation rubrics. |
+| **Handshake · Project Banjo** | AI Training Contractor *(Freelance · Joined Dec 8, 2026 · Remote)* | **FrontierCode — DeepSWE benchmark with rubrics.** Authored fellow-driven solution patches for complex repository tasks, designed deterministic evaluation rubrics, and judged merge readiness (whether candidate patches meet engineering criteria for merge). |
+| **Handshake · Project Hertz** | AI Training Contractor *(Freelance · Remote)* | **Interactive coding-agent sandbox evaluation.** Executed real-world coding tasks end-to-end with an AI agent in a sandbox environment; audited each turn to continue or flag trajectory failures (intent drift, insufficient effort, unstated rules, asking vs. acting, false claims) and rated original vs. revised responses. |
 
 ### What an evaluation package requires
 
 | Piece | Why it decides task quality |
 | --- | --- |
 | **Runnable environment** | Containerized and deterministic so results never drift across agent runs. |
-| **Reference implementation** | Proves solvability end-to-end and establishes the passing baseline. |
-| **Automated scorer &amp; tests** | Grades actual functional outcomes and test suites rather than surface formatting. |
-| **Leakage &amp; rubric audit** | Prevents answer leakage in visible assets and calibrates weighted scoring rubrics. |
-| **Failure attribution** | Isolates agent reasoning errors, hallucinated claims, scorer defects, and environment issues. |
+| **Reference patch &amp; tests** | Proves solvability end-to-end and establishes the merge-ready baseline. |
+| **Automated scorer &amp; rubrics** | Grades actual functional outcomes and rubric criteria rather than surface formatting. |
+| **Trajectory &amp; behavior audit** | Flags intent drift, unstated-rule violations, premature stopping, and false claims mid-run. |
+| **Leakage &amp; failure attribution** | Prevents answer leakage in visible assets and isolates reasoning, scorer, and environment errors. |
 
 ---
 
@@ -51,9 +53,9 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 | System | What it does |
 | --- | --- |
-| **[OpsPilot AI (Live Demo)](https://dilnawaz-ai.github.io/opspilot-ai/)** | Interactive AI-Powered Incident Detection, Investigation &amp; Resolution dashboard for microservice health, trace correlation, AI RCA, and MTTR/MTTA analytics. |
-| **[AI Resume Generator (Live Demo)](https://dilnawaz-ai.github.io/ai-resume-generator/)** | Guided step-by-step ATS resume builder with mandatory validation, skippable optional sections, pluggable LLM backend, and PDF/Markdown export. |
-| **[OpsPilot AI (Source)](https://github.com/Dilnawaz-ai/opspilot-ai)** | Java 21 + Spring Boot 3.4 backend, Apache Kafka with DLQ, Flyway PostgreSQL migrations, Python FastAPI AI analyzer, React + TypeScript UI, Docker Compose, and CI/CD. |
+| **[Personal Portfolio (`dilnawaz-ai.github.io`)](https://dilnawaz-ai.github.io/)** | **Featured live portfolio** built with React 18, Vite 6, Tailwind CSS v4, and Lucide Icons — showcasing AI evaluation benchmarks, backend systems, and live projects ([Source](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io)). |
+| **[OpsPilot AI (Live Demo)](https://dilnawaz-ai.github.io/opspilot-ai/)** | Interactive AI-Powered Incident Detection, Investigation &amp; Resolution dashboard for microservice health, trace correlation, AI RCA, and MTTR/MTTA analytics ([Source](https://github.com/Dilnawaz-ai/opspilot-ai)). |
+| **[AI Resume Generator (Live Demo)](https://dilnawaz-ai.github.io/ai-resume-generator/)** | Guided step-by-step ATS resume builder with mandatory validation, skippable optional sections, pluggable LLM backend, and PDF/Markdown export ([Source](https://github.com/Dilnawaz-ai/ai-resume-generator)). |
 
 ---
 
@@ -69,19 +71,18 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 <!-- activity:start -->
 
-**8 public repositories** · **2 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
+**8 public repositories** · **1 pull requests** · Flagship: [**Dilnawaz-ai.github.io**](https://dilnawaz-ai.github.io/)
 
 **Recent Pull Requests**
 
-- [Dilnawaz-ai/opspilot-ai #6 — fix: multi-tenant isolation, telemetry race conditions, lifecycle detection & frontend resilience](https://github.com/Dilnawaz-ai/opspilot-ai/pull/6) `OPEN`
 - [Dilnawaz-ai/opspilot-ai #1 — feat(incident): add incident postmortem report export API and UI](https://github.com/Dilnawaz-ai/opspilot-ai/pull/1) `MERGED`
 
 **Public Repositories**
 
-- [**Dilnawaz-ai.github.io**](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io) `JavaScript` — Personal portfolio website of Md Dilnawaz Zaman — AI Evaluation Specialist & Software Engineer
-- [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — AI Resume Generator - Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
+- [**Dilnawaz-ai.github.io**](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io) `JavaScript` — Personal portfolio website of Md Dilnawaz Zaman — AI Evaluation Specialist &amp; Software Engineer
+- [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
-- [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
+- [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Spring framework backend application
 - [**student-management-system**](https://github.com/Dilnawaz-ai/student-management-system) `Java` — Student Management System built with Java, JDBC and MySQL
 
 <sub>Updated automatically from the GitHub API.</sub>
@@ -91,6 +92,8 @@ I turn real-world software engineering problems into reproducible evaluation tas
 ---
 
 ## Projects
+
+**[Dilnawaz-ai.github.io (Portfolio)](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io)** — Personal portfolio website highlighting AI evaluation work (Project Dynamo, Project Banjo, Project Hertz), engineering stack, and live systems (`React 18`, `Vite 6`, `Tailwind CSS v4`, GitHub Pages). **[Visit Live Portfolio](https://dilnawaz-ai.github.io/)**.
 
 **[opspilot-ai](https://github.com/Dilnawaz-ai/opspilot-ai)** — AI-Powered Incident Detection, Investigation &amp; Resolution Platform (`Java 21`, `Spring Boot 3.4`, `Python FastAPI`, `React + TypeScript`, `Apache Kafka`, `PostgreSQL`, `Docker`). [Try the live demo](https://dilnawaz-ai.github.io/opspilot-ai/).
 
@@ -112,7 +115,7 @@ I turn real-world software engineering problems into reproducible evaluation tas
 | --- | --- |
 | **Languages** | Python · Java · JavaScript · TypeScript · SQL |
 | **Software Engineering** | Backend Development · Full-Stack Development · API Development · Spring Boot · FastAPI · React · Debugging · Code Review · Code Optimization |
-| **AI &amp; LLM Evaluation** | LLM Evaluation · AI Model Evaluation · RLHF · Prompt Engineering · AI Response Ranking · Hallucination Detection · Model Output Assessment · Evaluation Rubrics |
+| **AI &amp; LLM Evaluation** | DeepSWE Benchmarks · FrontierCode · LLM Evaluation · RLHF · Prompt Engineering · AI Response Ranking · Hallucination Detection · Trajectory Auditing · Evaluation Rubrics |
 | **Testing &amp; QA** | Unit Testing · Automated Testing · API Testing · Regression Testing · Quality Assurance · Test Case Development · Error Analysis |
 | **Tools &amp; Infra** | Git · REST APIs · CI/CD · Docker · PostgreSQL · MySQL · Apache Kafka · Database Management · Code Validation · Technical Documentation |
 
@@ -126,6 +129,6 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 ## Find me
 
-[LinkedIn](https://linkedin.com/in/mddilnawazzaman) · [GitHub](https://github.com/Dilnawaz-ai) · [OpsPilot AI Live Demo](https://dilnawaz-ai.github.io/opspilot-ai/) · mddilnawazzaman@gmail.com
+[**Portfolio (`dilnawaz-ai.github.io`)**](https://dilnawaz-ai.github.io/) · [LinkedIn](https://linkedin.com/in/mddilnawazzaman) · [GitHub](https://github.com/Dilnawaz-ai) · mddilnawazzaman@gmail.com
 
 B.Tech Computer Science and Engineering, Galgotias University, 2019–2023 (CGPA: 8.5)
