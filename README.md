@@ -71,18 +71,19 @@ I turn real-world software engineering problems into reproducible evaluation tas
 
 <!-- activity:start -->
 
-**8 public repositories** · **1 pull requests** · Flagship: [**Dilnawaz-ai.github.io**](https://dilnawaz-ai.github.io/)
+**8 public repositories** · **2 pull requests** · Flagship: [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai)
 
 **Recent Pull Requests**
 
+- [Dilnawaz-ai/opspilot-ai #6 — fix: multi-tenant isolation, telemetry race conditions, lifecycle detection & frontend resilience](https://github.com/Dilnawaz-ai/opspilot-ai/pull/6) `OPEN`
 - [Dilnawaz-ai/opspilot-ai #1 — feat(incident): add incident postmortem report export API and UI](https://github.com/Dilnawaz-ai/opspilot-ai/pull/1) `MERGED`
 
 **Public Repositories**
 
-- [**Dilnawaz-ai.github.io**](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io) `JavaScript` — Personal portfolio website of Md Dilnawaz Zaman — AI Evaluation Specialist &amp; Software Engineer
-- [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
+- [**Dilnawaz-ai.github.io**](https://github.com/Dilnawaz-ai/Dilnawaz-ai.github.io) `JavaScript` — Personal portfolio website of Md Dilnawaz Zaman — AI Evaluation Specialist & Software Engineer
+- [**ai-resume-generator**](https://github.com/Dilnawaz-ai/ai-resume-generator) `TypeScript` — AI Resume Generator - Guided step-by-step ATS resume builder with Spring Boot, React TypeScript, mandatory/skippable steps, and pluggable LLM backend
 - [**opspilot-ai**](https://github.com/Dilnawaz-ai/opspilot-ai) `Java` — OpsPilot AI - AI-Powered Incident Detection, Investigation and Resolution Platform
-- [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Spring framework backend application
+- [**StudentManagementSystem-Spring**](https://github.com/Dilnawaz-ai/StudentManagementSystem-Spring) `Java` — Engineering repository
 - [**student-management-system**](https://github.com/Dilnawaz-ai/student-management-system) `Java` — Student Management System built with Java, JDBC and MySQL
 
 <sub>Updated automatically from the GitHub API.</sub>
